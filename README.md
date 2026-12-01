@@ -1,3 +1,5 @@
+> **spm1d for MATLAB will stay at version 0.4 with bug support only.** No MATLAB version 0.5 is planned. The new functionality of spm1d 0.5 is available only in Python: **[spm1d 0.5](https://github.com/spm1d-org/spm1d-v0.5)**, documented at **[spm1d.org/spm1d-v0.5](https://spm1d.org/spm1d-v0.5/)**. Bug reports for the MATLAB 0.4 code remain welcome here. For questions please see [spm1d.org/support](https://spm1d.org/support/).
+
 [![Generic badge](https://img.shields.io/badge/MATLAB-R2025a-BLUE.svg)](https://shields.io/)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 ![Version](https://img.shields.io/badge/version-M.0.4.54-blue)
